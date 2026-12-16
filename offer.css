@@ -52,10 +52,16 @@ html[data-offer]{
 .plan.go1 li::before{color:var(--d-ac)}
 .plan.go1 .pick{background:var(--d-ac);border-color:var(--d-ac);color:var(--d-acink)}
 .plan.go1 .pick:hover{background:var(--d-ink);border-color:var(--d-ink);color:var(--d-acink)}
-.addon{display:grid;grid-template-columns:auto minmax(0,1fr) minmax(0,1fr);gap:18px;align-items:center;margin-top:18px;padding:20px 28px;border:1px dashed #B9AEDD;border-radius:26px}
-.addon p{margin:0;color:var(--mu)}
-.addon b{color:var(--ink)}
 .after{margin:20px 0 0;color:var(--mu)}
+
+/* three blocks on the same columns as the plans above; one gradient runs across all three */
+[data-offer] h2.under{margin-top:clamp(52px,6vw,84px)}
+.count3>div{display:flex;flex-direction:column;justify-content:flex-end;min-height:230px;padding:28px;border-radius:26px;color:#fff;background:linear-gradient(120deg,#140B2E,#2A1B6B)}
+.count3>div:nth-child(2){background:linear-gradient(120deg,#2A1B6B,#4338CA)}
+.count3>div:nth-child(3){background:linear-gradient(120deg,#4338CA,#7E22CE)}
+.count3 b{font-size:clamp(28px,2.9vw,38px);line-height:1.05;letter-spacing:-.03em;font-weight:800}
+.count3 span{margin-top:10px;font-size:17px;color:#F2EDFF}
+@media(max-width:960px){.count3>div{min-height:150px}}
 
 /* yes and no */
 .ans{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
@@ -63,5 +69,5 @@ html[data-offer]{
 .nos{list-style:none;margin:18px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:8px 26px;color:var(--mu)}
 .nos li::before{content:"\2715";color:var(--a2);font-weight:800;margin-right:8px}
 @media(max-width:960px){.plans{grid-template-columns:minmax(0,1fr)}.ans,.rail{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.rail{row-gap:30px}.rail:not(.t3) li:nth-child(2)::after{display:none}}
-@media(max-width:700px){.rail,.rail.t3,.addon{grid-template-columns:minmax(0,1fr)}.rail{row-gap:26px}.rail li{padding:0 0 0 60px;min-height:44px}.rail li:not(:last-child)::after,.rail:not(.t3) li:nth-child(2)::after{display:block;left:20px;right:auto;top:42px;bottom:-26px;width:2px;height:auto}.addon{gap:10px}}
+@media(max-width:700px){.rail,.rail.t3{grid-template-columns:minmax(0,1fr)}.rail{row-gap:26px}.rail li{padding:0 0 0 60px;min-height:44px}.rail li:not(:last-child)::after,.rail:not(.t3) li:nth-child(2)::after{display:block;left:20px;right:auto;top:42px;bottom:-26px;width:2px;height:auto}}
 @media(prefers-reduced-motion:reduce){.oq .st:not(.ask){animation:none}.plan .pick{transition:none}}
