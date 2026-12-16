@@ -242,25 +242,25 @@ def work():
 
 def packages():
     p = "../"
-    def card(id_, name, line, items, detail, check, img, main=False):
+    def card(id_, name, line, items, detail, check, img, main=False, check_to="contact/?need=A%20free%20check"):
         li = "".join(f"<li>{x}</li>" for x in items)
         q = name.replace(" ", "%20")
         return (f'<article class="pk3{" main" if main else ""} rv" id="{id_}"><div class="pk3-im">{img}</div><div class="pk3-tx"><h2>{name}</h2><p>{line}</p><ul>{li}</ul>'
                 f'<div class="pk3-go"><a class="btn-p" href="{p}contact/?need={q}">Start <span class="arr" aria-hidden="true"></span></a>'
-                f'<a class="btn-s" href="{p}contact/?need=A%20free%20check">{check}</a></div>'
+                f'<a class="btn-s" href="{p}{check_to}">{check}</a></div>'
                 f'<a class="more" href="{p}{detail}">Full breakdown &rarr;</a></div></article>')
     body = (card("community", "Community Growth", "A Telegram and Discord people come back to.",
                  ["A diagnosis first", "A weekly live moment, hosted", "A report every two weeks"], "community/", "Free community check",
                  pic(p, "tg-runesoul-help", "", 900, 1251, "top", lazy=False), True)
-            + card("engine", "Content Engine", "An X account people actually read, in your voice.",
-                   ["Voice and facts set up once", "A week of posts, written and checked", "You approve every post"], "engine/", "Free X check",
-                   pic(p, "space-sunpump", "", 900, 506, lazy=False))
+            + card("engine", "Content Engine", "Your X and LinkedIn, done for you.",
+                   ["Written in your voice", "Every fact checked", "You approve every post"], "engine/", "Two weeks free",
+                   pic(p, "space-sunpump", "", 900, 506, lazy=False), check_to="engine/#plans")
             + card("guard", "DontMiss Guard", "Scam cover for the hours your team sleeps.",
-                   ["Catches fake admins and links", "Answers only with approved facts", "A shadow week first"], "guard/", "Free Telegram check",
+                   ["Catches fake admins and links", "Answers only with approved facts", "A free week first"], "guard/", "Free Telegram check",
                    GUARD_MOCK))
-    steps = """<ol class="flow rv"><li><b>Brief</b>a minute</li><li><b>Call</b>20 minutes</li><li><b>Scope</b>three options, priced</li><li><b>Start</b>half upfront, USDC or USDT</li></ol>"""
+    steps = """<ol class="flow rv"><li><b>Brief</b>a minute</li><li><b>Call</b>20 minutes</li><li><b>Scope</b>three options, priced</li><li><b>Start</b>invoice in USDC or USDT</li></ol>"""
     return (head(p, "Packages · Leslie Odiaka (Obito)", "Community Growth, the Content Engine and DontMiss Guard, each with a free first step.", "packages/")
-            + header(p, "Packages") + '<main id="main"><div class="ph"><h1>Packages</h1><p class="lead">Three ways in. Each starts with a free check.</p></div>'
+            + header(p, "Packages") + '<main id="main"><div class="ph"><h1>Packages</h1><p class="lead">Three ways in. Each starts free.</p></div>'
             + f'<div class="sec" style="padding-top:20px"><div class="in"><div class="pk3s">{body}</div>'
             + f'<p class="aside rv">Only need your AMAs recapped? <a href="{p}contact/?need=AMA%20recaps">Start with recaps</a></p>'
             + f'<h2 class="h2 rv" style="margin-top:56px">How we start</h2>{steps}</div></div>'

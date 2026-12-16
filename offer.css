@@ -1,0 +1,67 @@
+/* Offer pages (16 Dec 2026): Content Engine, DontMiss Guard, How it works. Loaded last.
+   Colours and motion come from the vault's tools/design/tokens.css (purple and indigo, light; the dark set marks the choice to make). */
+html[data-offer]{
+  --bg:#FFFFFF;--shell:#F3F0FF;--paper:#FFFFFF;--sf:#F3F0FF;--ink:#1B1240;--mu:#5A4F86;--ac:#4338CA;--a2:#7E22CE;--ln:#DCD4F5;--tint:#E7E5FF;--glow:#E7E5FF;--deep:#140B2E;
+  --grad:linear-gradient(120deg,#2A1B6B 0%,#4338CA 55%,#7E22CE 100%);
+  --d-bg:#140B2E;--d-glow:#2A1B6B;--d-sf:#1D1340;--d-ink:#F2EDFF;--d-mu:#B9AEDD;--d-ac:#9C9DFF;--d-acink:#120A2A;--d-a2:#E2A8FF;--d-ln:#372B6B;
+  --dur-ui-base:240ms;--dur-reveal:533ms;--dur-settle:400ms;--ease-enter:cubic-bezier(.16,1,.3,1);--ease-emphasis:cubic-bezier(.34,1.56,.64,1)}
+[data-offer] body{background:var(--shell)}
+[data-offer] .top{background:rgba(243,240,255,.9)}
+[data-offer] .band.w{background:var(--bg)}
+[data-offer] h1{font-size:clamp(38px,5.6vw,68px);line-height:1;letter-spacing:-.04em;font-weight:800;margin-bottom:20px}
+[data-offer] h2{font-size:clamp(28px,3.8vw,44px);line-height:1.05;letter-spacing:-.03em;font-weight:800;margin-bottom:26px}
+[data-offer] h1 em{font-style:normal;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+[data-offer] .lede{font-size:clamp(18px,1.7vw,21px);max-width:34ch}
+[data-offer] .kick{text-transform:none;letter-spacing:0;font-size:15px}
+[data-offer] .cta{align-items:center;gap:12px 22px;margin-top:28px}
+
+/* the approval queue */
+.oq{position:relative;background:radial-gradient(120% 90% at 100% 0,var(--d-glow),var(--d-bg) 62%);color:var(--d-ink);border-radius:28px;padding:22px;box-shadow:0 40px 80px -44px rgba(20,11,46,.8)}
+.oq .h{display:flex;justify-content:space-between;font-size:13px;color:var(--d-mu);margin:0 4px 14px}
+.oq .p{background:var(--d-sf);border:1px solid var(--d-ln);border-radius:18px;padding:16px 18px;margin-top:12px}
+.oq .p>span{font-size:13px;color:var(--d-a2);font-weight:600}
+.oq .p p{margin:6px 0 14px;font-size:16px;line-height:1.45}
+.oq .st{display:inline-flex;align-items:center;gap:8px;min-height:32px;padding:0 14px;border-radius:999px;font-size:13px;font-weight:700;background:var(--d-ac);color:var(--d-acink)}
+.oq .st.ask{background:transparent;color:var(--d-ink);border:1.5px solid var(--d-ac)}
+.oq .st:not(.ask){animation:ok var(--dur-settle) var(--ease-emphasis) .9s both}
+@keyframes ok{from{transform:scale(.6);opacity:0}}
+
+/* numbered rail */
+.rail{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));counter-reset:r}
+.rail.t3{grid-template-columns:repeat(3,minmax(0,1fr))}
+.rail li{position:relative;counter-increment:r;padding:62px 22px 0 0}
+.rail li::before{content:counter(r);position:absolute;left:0;top:0;width:42px;height:42px;border-radius:50%;display:grid;place-items:center;background:var(--grad);color:#fff;font-weight:800;z-index:1}
+.rail li:not(:last-child)::after{content:"";position:absolute;left:42px;right:0;top:20px;height:2px;background:var(--ln)}
+.rail b{display:block;font-size:20px;letter-spacing:-.02em;margin-bottom:4px}
+.rail span{color:var(--mu)}
+
+/* plans: the free door is the dark one */
+.plans{display:grid;grid-template-columns:1.15fr 1fr 1fr;gap:18px;align-items:stretch}
+.plan{display:flex;flex-direction:column;background:var(--bg);border:1px solid var(--ln);border-radius:26px;padding:28px}
+.plan .k{font-size:14px;font-weight:600;color:var(--a2)}
+.plan h3{font-size:28px;line-height:1.1;letter-spacing:-.03em;font-weight:800;margin:6px 0 14px}
+.plan ul{list-style:none;margin:0 0 24px;padding:0;display:grid;gap:10px;color:var(--mu)}
+.plan li{position:relative;padding-left:24px}
+.plan li::before{content:"\2713";position:absolute;left:0;color:var(--ac);font-weight:800}
+.plan .pick{margin-top:auto;min-height:50px;border-radius:999px;border:1.5px solid var(--ac);background:transparent;color:var(--ac);font:700 15px/1 Sora,system-ui,sans-serif;cursor:pointer;transition:background var(--dur-ui-base),color var(--dur-ui-base)}
+.plan .pick:hover{background:var(--ac);color:#fff}
+.plan.go1{background:radial-gradient(120% 80% at 100% 0,var(--d-glow),var(--d-bg) 65%);border-color:var(--d-bg);color:var(--d-ink);box-shadow:0 40px 70px -44px rgba(20,11,46,.9)}
+.plan.go1 .k{color:var(--d-a2)}
+.plan.go1 h3{font-size:clamp(30px,3.2vw,40px)}
+.plan.go1 ul{color:var(--d-mu)}
+.plan.go1 li::before{color:var(--d-ac)}
+.plan.go1 .pick{background:var(--d-ac);border-color:var(--d-ac);color:var(--d-acink)}
+.plan.go1 .pick:hover{background:var(--d-ink);border-color:var(--d-ink);color:var(--d-acink)}
+.addon{display:grid;grid-template-columns:auto minmax(0,1fr) minmax(0,1fr);gap:18px;align-items:center;margin-top:18px;padding:20px 28px;border:1px dashed #B9AEDD;border-radius:26px}
+.addon p{margin:0;color:var(--mu)}
+.addon b{color:var(--ink)}
+.after{margin:20px 0 0;color:var(--mu)}
+
+/* yes and no */
+.ans{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.ans div{background:var(--tint);border-radius:22px;padding:22px;font-size:19px;line-height:1.25;font-weight:700;letter-spacing:-.02em}
+.nos{list-style:none;margin:18px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:8px 26px;color:var(--mu)}
+.nos li::before{content:"\2715";color:var(--a2);font-weight:800;margin-right:8px}
+@media(max-width:960px){.plans{grid-template-columns:minmax(0,1fr)}.ans,.rail{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.rail{row-gap:30px}.rail:not(.t3) li:nth-child(2)::after{display:none}}
+@media(max-width:700px){.rail,.rail.t3,.addon{grid-template-columns:minmax(0,1fr)}.rail{row-gap:26px}.rail li{padding:0 0 0 60px;min-height:44px}.rail li:not(:last-child)::after,.rail:not(.t3) li:nth-child(2)::after{display:block;left:20px;right:auto;top:42px;bottom:-26px;width:2px;height:auto}.addon{gap:10px}}
+@media(prefers-reduced-motion:reduce){.oq .st:not(.ask){animation:none}.plan .pick{transition:none}}

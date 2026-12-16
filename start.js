@@ -5,7 +5,7 @@
   var WA = "2349032991927";
   var EMAIL = "obitoisleslie004@gmail.com";
   var TG = "ObitoDontMiss"; // Telegram username without @; empty hides every Telegram button
-  var services = ["Free X presence check", "Engine Setup", "Engine Run", "Engine Quarter", "Free community check", "Community launch sprint", "Community growth", "AMA and Space recaps", "DontMiss Guard (Telegram)", "Free Telegram check", "AI data work", "Not sure yet"];
+  var services = ["Content Engine: free trial", "Content Engine: founding plan", "Content Engine: handover", "Free X presence check", "Free community check", "Community launch sprint", "Community growth", "AMA and Space recaps", "DontMiss Guard (Telegram)", "Free Telegram check", "AI data work", "Not sure yet"];
   var d = document.createElement("dialog");
   d.setAttribute("aria-labelledby", "st-title");
   d.innerHTML =
@@ -29,7 +29,7 @@
     '<li>I reply within 24 hours, usually much sooner, wherever you sent it.</li>' +
     '<li>For a paid package, a short call (about 20 minutes) on what you\'re launching and who approves the work.</li>' +
     '<li>You get a written scope with your options and prices in one message.</li>' +
-    '<li>Work starts once the first half is paid against the invoice, in USDC or USDT. The wallet address is only ever on that invoice, and I\'ll never send one to you unprompted.</li>' +
+    '<li>Paid work starts once the invoice is paid, in USDC or USDT. The wallet address is only ever on that invoice, and I\'ll never send one to you unprompted.</li>' +
     '</ol><p class="small st-fallback">Nothing opened? Email <a href="mailto:' + EMAIL + '">' + EMAIL + '</a> or DM <a href="https://x.com/ObitoDontMiss" target="_blank" rel="noopener">@ObitoDontMiss</a> on X. Your brief is copied, ready to paste.</p>' +
     '<div class="cta"><button class="btn ghost st-close" type="button">Back to the site</button></div></div>' +
     '</div>';
