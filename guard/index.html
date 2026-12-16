@@ -27,12 +27,15 @@
     <p class="lede">It removes scams and answers repeat questions. Your team keeps the bans.</p>
     <div class="cta"><button class="btn-p" data-start="DontMiss Guard (Telegram)">Start a free week <span class="arr" aria-hidden="true"></span></button><a class="btn-s" href="how-it-works/">How it works</a></div>
   </div>
-  <div class="tg" aria-label="Example of DontMiss Guard in a group and in the team chat">
-    <div class="th"><span>Your community</span><span>Example, 02:14</span></div>
-    <div class="msg"><span class="n">Member</span>Is the AMA tomorrow or Thursday?</div>
-    <div class="msg bot"><span class="n">Guard</span>Thursday, 18:00 UTC.</div>
-    <div class="msg bot"><span class="n">Guard</span>Removed a scam message. The team will never DM you first.</div>
-    <div class="msg team"><span class="n">Team chat, urgent</span>A member reports a drained wallet. Who's taking this?</div>
+  <div class="live lt" data-live="1" role="img" aria-label="Example: DontMiss Guard answers a member's question, removes a scam message and asks the team to decide on the ban">
+    <div class="lh"><span class="av">Y</span><span class="who"><b>Your community</b><small>Example, 02:14</small></span></div>
+    <ul class="feed">
+      <li class="m" data-wait="700"><b>Maya</b>Is the AMA tomorrow or Thursday?</li>
+      <li class="m mine" data-wait="500" data-typing="1000"><b>Guard</b>Thursday, 18:00 UTC.</li>
+      <li class="m scam" data-wait="1500"><span data-before hidden><b>Support Team</b>Wallet alert! Verify at <span style="white-space:nowrap">claim-yourproject.top</span></span><span data-after>Scam message removed</span></li>
+      <li class="m mine" data-wait="500" data-typing="800"><b>Guard</b>The team will never DM you first.</li>
+      <li class="card" data-wait="1300"><b>Your team chat</b>Support Team is muted until you decide.<span class="bt"><i data-press class="hit">Ban</i><i>Not a scam</i></span></li>
+    </ul>
   </div>
 </div></header>
 
@@ -69,14 +72,14 @@
 <section class="band flb"><div class="wrap">
   <h2>You also get</h2>
   <ul class="fl">
-    <li class="fi chip"><img src="../img/icons/bell.svg" alt="" width="22" height="22" draggable="false">Urgent alerts</li>
-    <li class="fi chip"><img src="../img/icons/moon.svg" alt="" width="22" height="22" draggable="false">Evening summary</li>
-    <li class="fi lg"><img src="../img/icons/telegram.svg" alt="Telegram" width="44" height="44" draggable="false"></li>
-    <li class="fi chip"><img src="../img/icons/undo-2.svg" alt="" width="22" height="22" draggable="false">One-tap undo</li>
-    <li class="fi chip"><img src="../img/icons/volume-x.svg" alt="" width="22" height="22" draggable="false">Quiet mode for AMAs</li>
-    <li class="fi chip"><img src="../img/icons/chart-column.svg" alt="" width="22" height="22" draggable="false">Weekly report</li>
-    <li class="fi chip"><img src="../img/icons/link-2-off.svg" alt="" width="22" height="22" draggable="false">Scam links removed</li>
-    <li class="fi chip"><img src="../img/icons/shield-check.svg" alt="" width="22" height="22" draggable="false">Cover at 2am</li>
+    <li class="fi obj" data-3d="bell"><img src="../img/3d/still/bell.webp" alt="" width="400" height="400" loading="lazy" draggable="false"><span>Urgent alerts</span></li>
+    <li class="fi obj" data-3d="moon"><img src="../img/3d/still/moon.webp" alt="" width="400" height="400" loading="lazy" draggable="false"><span>Evening summary</span></li>
+    <li class="fi obj" data-3d="telegram"><img src="../img/3d/still/telegram.webp" alt="Telegram" width="400" height="400" loading="lazy" draggable="false"></li>
+    <li class="fi obj" data-3d="undo"><img src="../img/3d/still/undo.webp" alt="" width="400" height="400" loading="lazy" draggable="false"><span>One-tap undo</span></li>
+    <li class="fi obj" data-3d="quiet"><img src="../img/3d/still/quiet.webp" alt="" width="400" height="400" loading="lazy" draggable="false"><span>Quiet mode for AMAs</span></li>
+    <li class="fi obj" data-3d="chart"><img src="../img/3d/still/chart.webp" alt="" width="400" height="400" loading="lazy" draggable="false"><span>Weekly report</span></li>
+    <li class="fi obj" data-3d="chain"><img src="../img/3d/still/chain.webp" alt="" width="400" height="400" loading="lazy" draggable="false"><span>Scam links removed</span></li>
+    <li class="fi obj" data-3d="shield"><img src="../img/3d/still/shield.webp" alt="" width="400" height="400" loading="lazy" draggable="false"><span>Cover at 2am</span></li>
   </ul>
 </div></section>
 </main>
@@ -89,4 +92,5 @@
 <script src="../site.js" defer></script>
 <script src="../start.js"></script>
 <script src="../float.js" defer></script>
+<script src="../live.js" defer></script>
 </body></html>

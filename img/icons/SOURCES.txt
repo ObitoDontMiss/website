@@ -1,4 +1,5 @@
-x, buffer, telegram, discord: Simple Icons v15 (CC0), brand colours. linkedin: Simple Icons v13 (CC0).
+x, buffer, telegram, discord: Simple Icons v15 (CC0). linkedin: Simple Icons v13 (CC0).
 typefully: the mark Typefully serves on its own site (typefully.com/icon/safari-pinned-tab.svg), 16 Dec 2026.
-Everything else: Lucide 0.544.0 (ISC licence).
 Logos belong to their owners and only show which tools and platforms the service works with.
+../3d/gamepad: "Gamepad" from Poly Haven (CC0), cable removed, recoloured in the shader.
+All other 3D objects: our own models in _build/3d/icons3d.js, drawn with three.js 0.171 (MIT).
