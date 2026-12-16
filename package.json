@@ -1,0 +1,13 @@
+{
+  "name": "obitodontmiss-site",
+  "version": "1.0.0",
+  "description": "Leslie Odiaka (Obito) - Web3 community growth",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "echo 'Static site ready'"
+  },
+  "dependencies": {
+    "@vercel/analytics": "^1.4.1"
+  }
+}

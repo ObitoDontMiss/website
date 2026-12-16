@@ -70,7 +70,7 @@
   }
 
   // the brief: chips plus two fields, sent as an email with everything filled in
-  var EMAIL = "obitoisleslie004@gmail.com";
+  var EMAIL = "leslie@obitodontmiss.com";
   document.querySelectorAll("form.brief").forEach(function (f) {
     var err = f.querySelector(".err"), ok = f.querySelector(".ok");
     var pre = new URLSearchParams(location.search).get("need");

@@ -3,7 +3,7 @@
 // Sending opens an email with the brief filled in; the other routes copy the brief first.
 (function () {
   var WA = "2349032991927";
-  var EMAIL = "obitoisleslie004@gmail.com";
+  var EMAIL = "leslie@obitodontmiss.com";
   var TG = "ObitoDontMiss"; // Telegram username without @; empty hides every Telegram button
   var services = ["Content Engine: free trial", "Content Engine: founding plan", "Content Engine: handover", "Free X presence check", "Free community check", "Community launch sprint", "Community growth", "AMA and Space recaps", "DontMiss Guard (Telegram)", "Free Telegram check", "AI data work", "Not sure yet"];
   var d = document.createElement("dialog");
