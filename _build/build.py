@@ -365,7 +365,7 @@ if __name__ == "__main__":
     write("404.html", notfound())
     for rel, cur in [("community/index.html", "Packages"), ("engine/index.html", "Packages"), ("guard/index.html", "Packages"), ("data/index.html", "CV")]:
         refresh_old(rel, cur)
-    urls = ["", "work/", "packages/", "community/", "engine/", "guard/", "cv/", "about/", "contact/"]
+    urls = ["", "work/", "packages/", "community/", "engine/", "guard/", "guard/how-it-works/", "cv/", "about/", "contact/"]
     write("sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
           + "".join(f"  <url><loc>{SITE}{u}</loc></url>\n" for u in urls) + "</urlset>\n")
     write("robots.txt", f"User-agent: *\nAllow: /\nSitemap: {SITE}sitemap.xml\n")
