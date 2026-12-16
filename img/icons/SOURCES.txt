@@ -1,0 +1,4 @@
+x, buffer, telegram, discord: Simple Icons v15 (CC0), brand colours. linkedin: Simple Icons v13 (CC0).
+typefully: the mark Typefully serves on its own site (typefully.com/icon/safari-pinned-tab.svg), 16 Dec 2026.
+Everything else: Lucide 0.544.0 (ISC licence).
+Logos belong to their owners and only show which tools and platforms the service works with.
